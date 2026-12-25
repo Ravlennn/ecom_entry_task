@@ -1,0 +1,47 @@
+# Исходные материалы заданий
+/courier_scheduling/FULL_TASK.md
+/courier_scheduling/checker.py
+/courier_scheduling/evaluation/
+/courier_scheduling/instances/
+/routing/TASK.md
+/routing/checker.py
+/routing/instances/
+
+# Индивидуальные решения входят в полную версию для сдачи
+/courier_scheduling/solution/solutions/
+/routing/solution/solutions/
+*_sol.json
+
+# Локальные проверки
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Локальные настройки, временные файлы и архивы
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.zip
+*.7z
